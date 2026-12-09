@@ -1,5 +1,7 @@
 # TaskFlow Pro — Native SwiftUI iOS Application
 
+> **Developed by [`rushil_prj`](https://rushilprj.vercel.app)** · GitHub: [`@rushilprj`](https://github.com/rushilprj) · Built in 2 Days
+
 A full-featured, luxury-grade To-Do & Productivity app crafted with **SwiftUI** and modern iOS architecture.
 
 ---
@@ -112,3 +114,14 @@ TaskFlow/
 │   └── Resources/
 │       └── Assets.xcassets/          # App Icons and Accent Colors
 ```
+
+---
+
+## 👨‍💻 Developer & Credits
+
+* **Developer:** **rushil_prj** (Rushil Prajapati)
+* **GitHub:** [@rushilprj](https://github.com/rushilprj)
+* **Source Repository:** [github.com/rushilprj/taskflow](https://github.com/rushilprj/taskflow)
+* **Case Study & Portfolio:** [rushilprj.vercel.app/projects/taskflow](https://rushilprj.vercel.app/projects/taskflow)
+
+> **Developed by `rushil_prj`** · Released under the [MIT License](LICENSE) © 2026 `rushil_prj`.

@@ -57,6 +57,8 @@ public struct SettingsView: View {
                         }
                     }
                     .padding(.vertical, 4)
+                } footer: {
+                    Text("Developed by rushil_prj • TaskFlow Pro")
                 }
                 
                 // Appearance Settings
@@ -130,7 +132,14 @@ public struct SettingsView: View {
                 }
                 
                 // App Information
-                Section("About") {
+                Section {
+                    HStack {
+                        Text("Developer")
+                        Spacer()
+                        Text("rushil_prj")
+                            .font(.subheadline.weight(.semibold))
+                            .foregroundColor(themeManager.currentTheme.primaryColor)
+                    }
                     HStack {
                         Text("App Version")
                         Spacer()
@@ -143,6 +152,36 @@ public struct SettingsView: View {
                         Text("SwiftUI • Clean MVVM")
                             .foregroundColor(.secondary)
                     }
+                    if let repoURL = URL(string: "https://github.com/rushilprj/taskflow") {
+                        Link(destination: repoURL) {
+                            HStack {
+                                Text("GitHub Source")
+                                    .foregroundColor(.primary)
+                                Spacer()
+                                Text("rushilprj/taskflow")
+                                    .font(.caption)
+                                    .foregroundColor(.secondary)
+                            }
+                        }
+                    }
+                    if let siteURL = URL(string: "https://rushilprj.vercel.app") {
+                        Link(destination: siteURL) {
+                            HStack {
+                                Text("Portfolio")
+                                    .foregroundColor(.primary)
+                                Spacer()
+                                Text("rushilprj.vercel.app")
+                                    .font(.caption)
+                                    .foregroundColor(.secondary)
+                            }
+                        }
+                    }
+                } header: {
+                    Text("About")
+                } footer: {
+                    Text("Developed by rushil_prj • Source on GitHub")
+                        .frame(maxWidth: .infinity, alignment: .center)
+                        .padding(.top, 4)
                 }
                 
                 // Logout Section

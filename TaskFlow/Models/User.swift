@@ -1,3 +1,11 @@
+//
+//  User.swift
+//  TaskFlow Pro
+//
+//  Developed by rushil_prj
+//  Source: https://github.com/rushilprj/taskflow
+//
+
 import Foundation
 
 public struct User: Codable, Identifiable, Equatable {

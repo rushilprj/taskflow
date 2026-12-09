@@ -1,3 +1,11 @@
+//
+//  LoginView.swift
+//  TaskFlow Pro
+//
+//  Developed by rushil_prj
+//  Source: https://github.com/rushilprj/taskflow
+//
+
 import SwiftUI
 
 public struct LoginView: View {
@@ -174,6 +182,23 @@ public struct LoginView: View {
                             }
                             .font(.caption)
                             .foregroundColor(.secondary)
+                            
+                            // Developer Attribution
+                            HStack(spacing: 6) {
+                                Image(systemName: "chevron.left.forwardslash.chevron.right")
+                                    .font(.caption2.bold())
+                                    .foregroundColor(themeManager.currentTheme.primaryColor)
+                                Text("Developed by ")
+                                    .foregroundColor(.secondary)
+                                + Text("rushil_prj")
+                                    .fontWeight(.semibold)
+                                    .foregroundColor(themeManager.currentTheme.primaryColor)
+                            }
+                            .font(.caption)
+                            .padding(.horizontal, 14)
+                            .padding(.vertical, 7)
+                            .background(themeManager.currentTheme.primaryColor.opacity(0.12))
+                            .clipShape(Capsule())
                             .padding(.bottom, 24)
                         }
                     }
